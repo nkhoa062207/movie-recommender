@@ -10,7 +10,7 @@ Work in progress.
 - [x] Built a genre-based "similar movies" recommender
 - [x] Improved it by breaking ties with popularity
 - [x] Collaborative filtering ("people who liked this also liked")
-- [ ] Evaluate models with precision@k and recall@k
+- [x] Evaluate models with precision@k and recall@k
 - [ ] Streamlit web app
 
 ## Notebooks
