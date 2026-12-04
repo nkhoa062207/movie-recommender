@@ -1,6 +1,8 @@
 # Movie Recommender
 A recommendation app that suggests movies based on what you like, built with Python, the MovieLens dataset, and Streamlit.
 
+**[Try the live app](https://movie-recommender-avzpfbk5u8emn9zt5r3zkj.streamlit.app/)**
+
 ## Status
 Work in progress.
 
