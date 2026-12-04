@@ -11,7 +11,7 @@ Work in progress.
 - [x] Improved it by breaking ties with popularity
 - [x] Collaborative filtering ("people who liked this also liked")
 - [x] Evaluate models with precision@k and recall@k
-- [ ] Streamlit web app
+- [x] Streamlit web app
 
 ## Notebooks
 - [`notebooks/01_explore_data.ipynb`](notebooks/01_explore_data.ipynb): data exploration and first recommenders
