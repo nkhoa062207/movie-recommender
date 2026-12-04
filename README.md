@@ -22,3 +22,16 @@ Work in progress.
 
 ## Data
 [MovieLens Latest Small](https://grouplens.org/datasets/movielens/latest/) from GroupLens Research.
+
+## Results
+Evaluated by hiding 20% of ratings, recommending 10 movies per user, and checking
+whether they included movies the user rated 4+ stars in the hidden set.
+
+| Model | Hit rate | Precision@10 | Recall@10 |
+|---|---|---|---|
+| Popularity baseline | 0.398 | 0.077 | 0.057 |
+| Collaborative filtering | 0.441 | 0.069 | 0.069 |
+
+Collaborative filtering personalizes better (higher hit rate and recall), while the
+popularity baseline is slightly more precise. Results come from a single random split,
+so small differences may be noise.
