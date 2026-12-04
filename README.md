@@ -4,7 +4,7 @@ A recommendation app that suggests movies based on what you like, built with Pyt
 **[Try the live app](https://movie-recommender-avzpfbk5u8emn9zt5r3zkj.streamlit.app/)**
 
 ## Status
-Work in progress.
+Finished
 
 ## Progress
 - [x] Loaded MovieLens (100k ratings) and explored rating patterns
